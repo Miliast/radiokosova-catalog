@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-29T02:13:25.693Z",
+ "generatedAt": "2026-11-29T10:37:49.951Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -3312,17 +3312,17 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 287
+   "fails": 288
   },
   {
    "id": "radiok4",
    "online": true,
-   "fails": 0
+   "fails": 1
   },
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 228
+   "fails": 229
   },
   {
    "id": "capitalfm",
@@ -3392,7 +3392,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 402
+   "fails": 403
   },
   {
    "id": "ubtcampus",
