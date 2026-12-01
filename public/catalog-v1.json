@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T02:28:14.341Z",
+ "generatedAt": "2026-12-01T21:25:27.309Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -681,6 +681,15 @@
    "description": "Një podcast autentik nga Telegrafi, ku çdo episod sjell në qendër të vëmendjes historitë, sfidat dhe sukseset e figurave më të ndritura nga bota e sportit. Me një atmosferë të ngrohtë dhe biseda të thella, Lavdimi, Romaku dhe Shkumbini i ftojnë mysafirët të ndajnë përvojat e tyre, historitë e rrëfimet interesante, të zbulojnë anën e panjohur të famës dhe të inspirojnë dëgjuesit me rrëfime autentike dhe emocionale. 🎧 Çdo javë – një histori e re, një yll i ri në arenë",
    "episodes": [
     {
+     "id": "1812021835:154c2c39-e1fc-4cb7-8985-58a24c232abe",
+     "title": "#108 – Arena e Yjeve – Besart Cecelia rrëfen karrierën si futbollist dhe trajner",
+     "audioUrl": "https://media.transistor.fm/a5ee62b0/0541434a.mp3",
+     "publishedAt": "2026-11-29T12:00:00.000Z",
+     "durationSec": 3850,
+     "imageUrl": "https://img.transistorcdn.com/VZEb9k52eoEUJBpREtmd0yvZ30vLGUJ-a9gpJmUz8Bo/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS82NWIz/OTY4N2U2NWM5NDQz/ZTg2MDU4ZWVlNTAx/ZTIzYi5qcGc.jpg",
+     "description": "Ish-futbollisti kosovar Besart Cecelia është mysafir në episodin e radhës të podcastit “Arena e Yjeve”, ku flet për rrugëtimin e tij në futboll, nga karriera si lojtar deri te përvoja si trajner. Cecelia kujton fillimet te KF Vushtrria dhe Minatori ’89, përvojat në futbollin turk me Mudurnun dhe Bolusporin, si dhe periudhat te Flamurtari, Drita, Gjilani, Zrinjski, Liria e Prizrenit dhe Trepça. Një pjesë e bisedës i kushtohet kalimit në rolin e trajnerit, punës me grupmoshat e reja dhe përvojave…"
+    },
+    {
      "id": "1812021835:6f4354c9-73df-4d33-8212-f4f5df526289",
      "title": "#107 – Arena e Yjeve – Kosova në Ligën e Kombeve, çfarë shkoi mirë e ku dështuan Dardan",
      "audioUrl": "https://media.transistor.fm/04953c09/239ab2c7.mp3",
@@ -850,15 +859,6 @@
      "durationSec": 3368,
      "imageUrl": "https://img.transistorcdn.com/FMbtfHXgmDtWp9EbxQTw2CegblzNyC6a3GDyO4DFSW4/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8yOGMz/Mzk3ZDEwM2U2NjEz/OWRjNDRjNzU3YTFm/ZjY3Yy5qcGc.jpg",
      "description": "Në episodin më të ri të podcastit “Arena e Yjeve”, i ftuar ishte ish-futbollisti i njohur kosovar Visar Zogiani, i cili foli për rrugëtimin e tij në futboll, momentet më të veçanta të karrierës dhe opinionet e tij rreth futbollit vendor dhe atij evropian. Gjatë bisedës, Zogiani kujtoi debutimin e tij në futbollin profesionist si vetëm 16-vjeçar, në kohën kur trajner i ekipit ishte Eroll Salihu. Ai tregoi edhe për periudhën e gjatë te KEK, ku kaloi shtatë vite, duke e cilësuar atë si një nga eta…"
-    },
-    {
-     "id": "1812021835:da069328-95d8-477e-a664-e79b57e5735d",
-     "title": "#88 - Arena e Yjeve – Fidan Shatri, basketbolli, sfidat dhe sporti në Kosovë",
-     "audioUrl": "https://media.transistor.fm/998748b6/74bce02a.mp3",
-     "publishedAt": "2026-05-12T16:29:00.000Z",
-     "durationSec": 3285,
-     "imageUrl": "https://img.transistorcdn.com/ZWGqKfnVyaIAFGWXzypfKNOJGeaKbGi9GgwBcUJPWaI/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9hODc2/OWFhOTdkNTlkMWI1/MDdhZjk3NzI3MzBl/ZjcxOC5qcGc.jpg",
-     "description": "Në episodin më të ri të podcastit “Arena e Yjeve”, i ftuar ishte ish-trajneri i basketbollit dhe ushtruesi i detyrës së drejtorit ekzekutiv të Agjencisë për Sport, Fidan Shatri, i cili foli për rrugëtimin e tij në basketboll, sfidat e sportit kosovar dhe projektet që pritet të ndikojnë në zhvillimin e sportit në vend. Gjatë bisedës, Shatri zbuloi se një nga sukseset më të mëdha në karrierën e tij ishte puna me ekipin e femrave të KB Prishtina, duke vlerësuar përkushtimin dhe frymën fituese që i…"
     }
    ]
   },
@@ -2311,6 +2311,33 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26585",
+     "title": "Meri Shehu zbulon shenjat tradhtare, lekiste dhe pasionante!/ Wake Up",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26585/meri-shehu-zbulon-shenjat-tradhtare-lekiste-dhe-pasionante-wake-up.mp3",
+     "publishedAt": "2026-12-01T10:35:23.000Z",
+     "durationSec": 1399,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26584",
+     "title": "Çfarë do të kishe dashur të mësoje më herët? Personazhet rrëfejnë pengjet/ Wake Up",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26584/cfare-do-te-kishe-dashur-te-mesoje-me-heret-personazhet-rrefejne-pengjet-wake-up.mp3",
+     "publishedAt": "2026-12-01T10:34:32.000Z",
+     "durationSec": 1314,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26578",
+     "title": "Opozita dënon njëzëri dhunën ndaj deputetit Hoti, kërkohet dorëheqje! 30/11/2026",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26578/opozita-denon-njezeri-dhunen-ndaj-deputetit-hoti-kerkohet-doreheqje-30-11-2026.mp3",
+     "publishedAt": "2026-11-30T15:30:00.000Z",
+     "durationSec": 439,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26576",
      "title": "Instagrami i mbushur me “story” nga lokacione të ndryshme! Ku janë “arratistur” shqiptarët?/ Wake Up",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26576/instagrami-i-mbushur-me-story-nga-lokacione-te-ndryshme-ku-jane-arratistur-shqiptaret-wake-up.mp3",
@@ -2461,33 +2488,6 @@
      "publishedAt": "2026-11-26T13:56:59.000Z",
      "durationSec": 4117,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26537",
-     "title": "Fyerja e kolegut mund t’ju kushtojë deri në një vit burg! Avokati: Çfarë duhet të bëni?!/ Wake Up",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26537/fyerja-e-kolegut-mund-tju-kushtoje-deri-ne-nje-vit-burg-avokati-cfare-duhet-te-beni-wake-up.mp3",
-     "publishedAt": "2026-11-26T11:33:49.000Z",
-     "durationSec": 1300,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26536",
-     "title": "Urat problematike në Shqipëri, eksperti shpjegon arsyet!/ Wake Up",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26536/urat-problematike-ne-shqiperi-eksperti-shpjegon-arsyet-wake-up.mp3",
-     "publishedAt": "2026-11-26T11:33:34.000Z",
-     "durationSec": 1429,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26525",
-     "title": "Deputetët fjalime me Chatgpt? Nga Devpos te Pago, e ardhmja e parave në Shqipëri",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26525/deputetet-fjalime-me-chatgpt-nga-devpos-te-pago-e-ardhmja-e-parave-ne-shqiperi.mp3",
-     "publishedAt": "2026-11-26T11:16:04.000Z",
-     "durationSec": 2369,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Tech Talk, një format televiziv, radiofonik dhe digjital që e sjell teknologjinë pranë njerëzve: nga inteligjenca artificiale dhe startup-et, te siguria online, puna, familja, argëtimi dhe mënyra se si do të jetojmë nesër."
     }
    ]
   },
@@ -3312,7 +3312,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 292
+   "fails": 293
   },
   {
    "id": "radiok4",
@@ -3322,7 +3322,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 233
+   "fails": 234
   },
   {
    "id": "capitalfm",
@@ -3392,7 +3392,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 407
+   "fails": 408
   },
   {
    "id": "ubtcampus",
@@ -3431,18 +3431,18 @@
   },
   {
    "id": "glamradio",
-   "online": false,
-   "fails": 2
+   "online": true,
+   "fails": 0
   },
   {
    "id": "glamcoffee",
-   "online": false,
-   "fails": 2
+   "online": true,
+   "fails": 0
   },
   {
    "id": "glamgold",
-   "online": false,
-   "fails": 2
+   "online": true,
+   "fails": 0
   },
   {
    "id": "oxygen",
@@ -3472,7 +3472,7 @@
   {
    "id": "radiorainca",
    "online": true,
-   "fails": 0
+   "fails": 1
   }
  ]
 }
