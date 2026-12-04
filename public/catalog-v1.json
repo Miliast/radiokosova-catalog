@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-04T10:18:50.845Z",
+ "generatedAt": "2026-12-04T19:45:47.248Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -2311,6 +2311,42 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26647",
+     "title": "Dhuna ndaj protestave, ngrihet komisioni hetimor parlamentar!",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26647/dhuna-ndaj-protestave-ngrihet-komisioni-hetimor-parlamentar.mp3",
+     "publishedAt": "2026-12-04T15:55:46.000Z",
+     "durationSec": 439,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26643",
+     "title": "Zakonet që po heqin dorë personazhet publik!/ Wake Up",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26643/zakonet-qe-po-heqin-dore-personazhet-publik-wake-up.mp3",
+     "publishedAt": "2026-12-04T11:36:59.000Z",
+     "durationSec": 1181,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26640",
+     "title": "Përse jemi të prirur të shohim për vite me rradhë filmat festiv? Psikologia zbulon arsyet/ Wake Up",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26640/perse-jemi-te-prirur-te-shohim-per-vite-me-rradhe-filmat-festiv-psikologia-zbulon-arsyet-wake-up.mp3",
+     "publishedAt": "2026-12-04T11:35:41.000Z",
+     "durationSec": 1415,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26637",
+     "title": "Ledjona flet hapur për videon virale mbi makinën në lëvizje/Binjakët për shenjat e zodiakut në BBV6",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26637/ledjona-flet-hapur-per-videon-virale-mbi-makinen-ne-levizje-binjaket-per-shenjat-e-zodiakut-ne-bbv6-2.mp3",
+     "publishedAt": "2026-12-04T11:13:30.000Z",
+     "durationSec": 3307,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Një emision ku, si asnjëherë më parë, mendimet dhe fjalët vijnë si në jetë, të pacensuruara… Mirë, ndoshta pak të censuruara. “Pardon My French” nga Jonida Aliçkolli, Niko Komani dhe Aulona Musta, ku e vetmja gjë që nuk dinë të bëjnë është të flasin frëngjisht!"
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26634",
      "title": "Një bashkëpunim me Luizin dhe banori më i ri i BBVIP 6?! Ja se çfarë thotë Bujar Qamili…",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26634/nje-bashkepunim-me-luizin-dhe-banori-me-i-ri-i-bbvip-6-ja-se-cfare-thote-bujar-qamili-2.mp3",
@@ -2453,42 +2489,6 @@
      "durationSec": 839,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26602",
-     "title": "61.5 % e të rinjve në Shqipëri jetojnë me prindërit! Personazhet: Shumë e vështirë!/ Wake Up",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26602/61-5-e-te-rinjve-ne-shqiperi-jetojne-me-prinderit-personazhet-shume-e-veshtire-wake-up.mp3",
-     "publishedAt": "2026-12-02T18:56:36.000Z",
-     "durationSec": 1361,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26599",
-     "title": "“Vetëm dy meshkuj kam dashuruar në jetë…”/Françeska Murati: Më kanë thënë eskortë…",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26599/vetem-dy-meshkuj-kam-dashuruar-ne-jete-franceska-murati-me-kane-thene-eskorte.mp3",
-     "publishedAt": "2026-12-02T18:30:23.000Z",
-     "durationSec": 1700,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Çdo gjë që ndodh rreth e qark nesh, drejtëpërdrejtë nga kryeqyteti. Revista ditore e ndodhive brenda dhe jashtë vendit vjen e trajtuar 360 gradë nga Top Albania Radio me të ftuar në studio, lidhje direkte dhe komunikim direkt me dëgjuesit përmes rrjeteve sociale."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26587",
-     "title": "“Do të doja që…”/ Marin Meksi zbulon gjithçka për masonerinë dhe historinë shqiptare: Ismail Qemali…",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26587/do-te-doja-qe-marin-meksi-zbulon-gjithcka-per-masonerine-dhe-historine-shqiptare-ismail-qemali.mp3",
-     "publishedAt": "2026-12-02T18:28:55.000Z",
-     "durationSec": 2538,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Të informohesh dhe të argëtohesh… duket si mision i pamundur! Por jo për Julian Hurdha dhe Anxhelo Shkreli! Dyshja sjellin për publikun “Top Fare”, një emision humoristik ku nuk do të mungojnë të qeshurat, por as aktualiteti. Java nis me programin më provokues dhe që nuk kursen askënd. Më pak sarkazëm, ironi e pak ‘spec djegës’, pasditet tuaja në Top Albania Radio nuk do jenë kurrë të mërzitshme!"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26590",
-     "title": "House Nation 01/12/2026",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26590/house-nation-01-12-2026.mp3",
-     "publishedAt": "2026-12-01T13:12:00.000Z",
-     "durationSec": 2933,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Programi legjendë i muzikës elektronike vjen në Top Albania Radio me Dj që bëri historinë 20 vjeçare, Dori Dj. Bëhuni pjesë e Party-t më shpërthyese ku nuk keni nevojë për biletë, vjen aty ku jeni."
     }
    ]
   },
@@ -3288,7 +3288,7 @@
   {
    "id": "radioplus",
    "online": true,
-   "fails": 1
+   "fails": 0
   },
   {
    "id": "valarinore",
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 296
+   "fails": 297
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 237
+   "fails": 238
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 411
+   "fails": 412
   },
   {
    "id": "ubtcampus",
