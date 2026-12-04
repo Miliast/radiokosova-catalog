@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T19:37:10.248Z",
+ "generatedAt": "2026-12-04T10:18:50.845Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -872,6 +872,17 @@
    "description": "Podcast i parë nga një media sportive në Shqipëri. Duele opinionesh nga Antoni, Denisi dhe Ndriçimi; me të ftuar të njohur dhe tifozë të zakonshëm nga komuniteti ynë sportiv.",
    "episodes": [
     {
+     "id": "1849137636:85b30f79-c95a-43ba-820a-562e52a55fe8",
+     "title": "Versus #301: Mesjava europiane, Barcelona fluturon në La Liga!",
+     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/130633788/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F3a2dbc0c-c073-5025-3d31-a90ac5435f4b.m4a",
+     "publishedAt": "2026-12-03T23:25:30.000Z",
+     "durationSec": 8321,
+     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
+     "description": "Komente dhe analiza për ndeshjet kryesore në Europë (kupa dhe liga). Barcelona fiton ndeshjen më të rëndësishme me shkëlqimin e Lamine Yamal, United zhytet edhe më shumë, kurse Bayern rikthehet te fitorja me Olise si titullar. 0:00 Real Madrid 35:57 Barcelona 1:01:29 Premier 1:40:54 Milan 2:01:58 Deklaratat 2:14:52 Parashikime",
+     "episodeNumber": 301,
+     "seasonNumber": 4
+    },
+    {
      "id": "1849137636:d2f6347f-992e-4ced-94f1-faee464e1f3f",
      "title": "Versus #300: Ngec Bayern, mallkimi vazhdon! Real Madrid dështon në shtëpi",
      "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/130341350/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F08c3e605-0967-e898-171b-c7b1da668847.m4a",
@@ -1078,17 +1089,6 @@
      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
      "description": "Shqipëria luan ndeshjen e radhës në Finlandë. Trajneri Maran vijon me plotësimin e \"puzzle\" për rindërtimin e skuadrës kuqezi, me ndryshim skemash dhe titullarësh. Në këtë episod gjeni komente, analiza dhe debate jo vetëm për kombëtaren, por edhe ngjarjet më pikante të javës. 0:00 Kombëtarja 1:14:30 Kosova 1:54:34 Cristiano 2:42:26 Man. City 3:00:19 Spanjë 3:10:32 Parashikime",
      "episodeNumber": 282,
-     "seasonNumber": 4
-    },
-    {
-     "id": "1849137636:32a9934c-359a-483b-b8ba-fede773469bb",
-     "title": "Versus #281: Nations League, komentet për San Marino - Shqipëri",
-     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/126521432/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-30%2F64f57342-c5f8-7566-62e0-9d527e7a97f3.m4a",
-     "publishedAt": "2026-09-30T00:29:25.000Z",
-     "durationSec": 8203,
-     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
-     "description": "Shqipëria luan ndeshjen e radhës në Nations League me San Marinon. Ju ftojmë të ndiqni komentet dhe debatin tonë për performancën e kuqezinjve në një periudhë kërkimi të emrave të rinj. 0:00 Shqiperia 1:18:01 Kosova 1:46:15 Te Tjera 2:14:11 Parashikime",
-     "episodeNumber": 281,
      "seasonNumber": 4
     }
    ]
@@ -3288,7 +3288,7 @@
   {
    "id": "radioplus",
    "online": true,
-   "fails": 0
+   "fails": 1
   },
   {
    "id": "valarinore",
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 295
+   "fails": 296
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 236
+   "fails": 237
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 410
+   "fails": 411
   },
   {
    "id": "ubtcampus",
