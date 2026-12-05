@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T02:30:08.964Z",
+ "generatedAt": "2026-12-05T12:11:19.586Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -371,6 +371,15 @@
    "description": "Në podkastin e Radios Evropa e Lirë, 5 pyetje, një temë sqarohet me ndihmën e profesionistëve dhe ekspertëve, përmes përgjigjeve që kapin thelbin.",
    "episodes": [
     {
+     "id": "1859577019:https://www.evropaelire.org/a/agon-ahmeti-kosova-be-arsimi/33913403.html",
+     "title": "Pse Kosovës do t’i duheshin mbi 100 vjet për ta arritur mesataren e BE-së në arsim?",
+     "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/12/04/5c4cb8b5-ad45-482d-8948-08df3ee82709_hq.mp3",
+     "publishedAt": "2026-12-05T10:48:11.000Z",
+     "durationSec": 1825,
+     "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
+     "description": "Nëse përparimi në arsim vazhdon me ritmin e pesë viteve të fundit, Kosovës do t’i duheshin më shumë se 100 vjet për ta arritur mesataren e Bashkimit Evropian, sipas një analize. Agon Ahmeti nga ETEA shpjegon në 5 pyetje se çfarë mund të bëjë Kosova për ta ngushtuar më shpejt këtë hendek."
+    },
+    {
      "id": "1859577019:https://www.evropaelire.org/a/prishtina-gjelberim-3-metra-katrore/33907084.html",
      "title": "\"Më pak se 3 metra katrorë gjelbërim për banor në Prishtinë\"",
      "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/11/27/0a4e103f-a1a0-46dc-87b6-08df3ee82709_hq.mp3",
@@ -540,15 +549,6 @@
      "durationSec": 1492,
      "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
      "description": "Në podkastin 5 Pyetje të Radios Evropa e Lirë, ish-zëvendësministri i Arsimit dhe eksperti i fushës, Dukagjin Pupovci, thotë se në Kosovë mungojnë analiza të mirëfillta për nevojat e tregut të punës."
-    },
-    {
-     "id": "1859577019:https://www.evropaelire.org/a/vaji-palmes-produkte-qumeshti/33801552.html",
-     "title": "Vaji i palmës në produktet e qumështit: Çfarë duhet të dimë?",
-     "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/07/11/1843267c-7be8-413d-4150-08decacf94d0_hq.mp3",
-     "publishedAt": "2026-07-11T09:57:53.000Z",
-     "durationSec": 1554,
-     "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
-     "description": "Në podkastin “5 pyetje”, profesori i Teknologjisë Ushqimore, Salih Salihu, flet për përdorimin e vajit të palmës, rëndësinë e leximit të etiketave dhe nevojën për kontrolle më të rregullta të produkteve në treg."
     }
    ]
   },
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 298
+   "fails": 299
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 239
+   "fails": 240
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 413
+   "fails": 414
   },
   {
    "id": "ubtcampus",
