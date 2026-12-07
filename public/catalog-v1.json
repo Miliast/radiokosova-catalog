@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T20:40:20.713Z",
+ "generatedAt": "2026-12-07T02:39:03.387Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -872,6 +872,17 @@
    "description": "Podcast i parë nga një media sportive në Shqipëri. Duele opinionesh nga Antoni, Denisi dhe Ndriçimi; me të ftuar të njohur dhe tifozë të zakonshëm nga komuniteti ynë sportiv.",
    "episodes": [
     {
+     "id": "1849137636:b0b1d3df-2b19-44f5-9f76-35f30459e59a",
+     "title": "Versus #302: Super Barça, United shpëton kokën! Çfarë dreqin po ndodh me Interin?!",
+     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/130820595/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F424620af-fc77-fb59-f177-a3caf4db84ff.m4a",
+     "publishedAt": "2026-12-07T00:56:11.000Z",
+     "durationSec": 10138,
+     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
+     "description": "Komente dhe analiza për ndeshjet kryesore në ligat europiane, veçanërisht në Serie A dhe La Liga, pa harruar Premier League me dy sfida të mëdha. Kjo fundjavë pati shumë surpriza! 0:00 Shorti EURO 51:29 Real Madrid 1:30:43 Barcelona 1:38:27 Serie A 2:27:04 Premier League 2:40:57 Parashikime",
+     "episodeNumber": 302,
+     "seasonNumber": 4
+    },
+    {
      "id": "1849137636:85b30f79-c95a-43ba-820a-562e52a55fe8",
      "title": "Versus #301: Mesjava europiane, Barcelona fluturon në La Liga!",
      "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/130633788/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F3a2dbc0c-c073-5025-3d31-a90ac5435f4b.m4a",
@@ -1078,17 +1089,6 @@
      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
      "description": "Shqipëria luan ndeshjen e katërt në Nations League, kësaj here në \"Air Albania\" kundër San Marinos. Vijojmë me komente, analiza dhe debate jo vetëm për kombëtaren, por edhe ngjarjet më pikante të javës nga arena ndërkombëtare. 0:00 Kombëtarja 1:04:52 Kosova 1:26:12 Nations League 2:00:30 Messi",
      "episodeNumber": 283,
-     "seasonNumber": 4
-    },
-    {
-     "id": "1849137636:f00292eb-c8ce-4967-8fea-658d26889edb",
-     "title": "Versus #282: Nations League, komentet për Finlandë - Shqipëri",
-     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/126791546/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-4%2F3cc24652-ff3b-5b33-798e-f1101e066739.m4a",
-     "publishedAt": "2026-10-04T11:44:21.000Z",
-     "durationSec": 11536,
-     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
-     "description": "Shqipëria luan ndeshjen e radhës në Finlandë. Trajneri Maran vijon me plotësimin e \"puzzle\" për rindërtimin e skuadrës kuqezi, me ndryshim skemash dhe titullarësh. Në këtë episod gjeni komente, analiza dhe debate jo vetëm për kombëtaren, por edhe ngjarjet më pikante të javës. 0:00 Kombëtarja 1:14:30 Kosova 1:54:34 Cristiano 2:42:26 Man. City 3:00:19 Spanjë 3:10:32 Parashikime",
-     "episodeNumber": 282,
      "seasonNumber": 4
     }
    ]
@@ -3303,7 +3303,7 @@
   {
    "id": "radioprishtina",
    "online": true,
-   "fails": 1
+   "fails": 0
   },
   {
    "id": "radio1",
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 303
+   "fails": 304
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 244
+   "fails": 245
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 418
+   "fails": 419
   },
   {
    "id": "ubtcampus",
@@ -3473,7 +3473,7 @@
   {
    "id": "radiorainca",
    "online": true,
-   "fails": 0
+   "fails": 1
   }
  ]
 }
