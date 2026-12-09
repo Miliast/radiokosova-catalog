@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T15:38:22.359Z",
+ "generatedAt": "2026-12-09T01:55:11.240Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -872,6 +872,17 @@
    "description": "Podcast i parë nga një media sportive në Shqipëri. Duele opinionesh nga Antoni, Denisi dhe Ndriçimi; me të ftuar të njohur dhe tifozë të zakonshëm nga komuniteti ynë sportiv.",
    "episodes": [
     {
+     "id": "1849137636:aeacdff2-2cce-4649-8019-9b5a9c4bacf5",
+     "title": "Versus #303: Champions League, Barcelona - Manchester City & Bayern - Slavia",
+     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/130977049/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F56be6f0e-bad1-a685-5f38-cb84a38de86c.m4a",
+     "publishedAt": "2026-12-08T23:50:00.000Z",
+     "durationSec": 5298,
+     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
+     "description": "Rikthehen emocionet e Champions League! Komentojmë ndeshjet e mbrëmjes me Ditmar Bicajn dhe Pano Sokon, veçanërisht për ndeshjet Barcelona - Manchester City dhe Bayern - Slavia. Në vijim, parashikojmë sfidat e nesërme. 0:00 Champions Night 1:25:17 Parashikime",
+     "episodeNumber": 303,
+     "seasonNumber": 4
+    },
+    {
      "id": "1849137636:b0b1d3df-2b19-44f5-9f76-35f30459e59a",
      "title": "Versus #302: Super Barça, United shpëton kokën! Çfarë dreqin po ndodh me Interin?!",
      "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/130820595/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F424620af-fc77-fb59-f177-a3caf4db84ff.m4a",
@@ -1078,17 +1089,6 @@
      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
      "description": "Përfaqësuesja e Kosovës është krenaria jonë dhe ka vëmendje maksimale për rrugëtimin e saj spektakolar. Bisedojmë me Bajram Shalën, menaxher i ekipit të \"Dardanëve\", për të zbuluar sekretet e vëllezërve. Në vijim, komentojmë edhe ngjarjet më pikante të javës nga arena ndërkombëtare. 0:00 Kosova 1:50:32 Parashikimet",
      "episodeNumber": 284,
-     "seasonNumber": 4
-    },
-    {
-     "id": "1849137636:dd4adb91-78e9-4689-88cd-35766258e967",
-     "title": "Versus #283: Nations League, komentet për Shqipëri - San Marino",
-     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/126978615/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F96b80341-d929-d672-aa9b-2796aa48ec2a.m4a",
-     "publishedAt": "2026-10-06T23:38:17.000Z",
-     "durationSec": 8078,
-     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
-     "description": "Shqipëria luan ndeshjen e katërt në Nations League, kësaj here në \"Air Albania\" kundër San Marinos. Vijojmë me komente, analiza dhe debate jo vetëm për kombëtaren, por edhe ngjarjet më pikante të javës nga arena ndërkombëtare. 0:00 Kombëtarja 1:04:52 Kosova 1:26:12 Nations League 2:00:30 Messi",
-     "episodeNumber": 283,
      "seasonNumber": 4
     }
    ]
@@ -3293,7 +3293,7 @@
   {
    "id": "valarinore",
    "online": true,
-   "fails": 0
+   "fails": 1
   },
   {
    "id": "radiokosovaelire",
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 307
+   "fails": 308
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 248
+   "fails": 249
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 422
+   "fails": 423
   },
   {
    "id": "ubtcampus",
