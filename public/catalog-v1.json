@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T15:00:35.491Z",
+ "generatedAt": "2026-12-10T05:46:25.149Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -872,6 +872,17 @@
    "description": "Podcast i parë nga një media sportive në Shqipëri. Duele opinionesh nga Antoni, Denisi dhe Ndriçimi; me të ftuar të njohur dhe tifozë të zakonshëm nga komuniteti ynë sportiv.",
    "episodes": [
     {
+     "id": "1849137636:b3ac478a-f14b-41da-b18a-24317160bf2d",
+     "title": "Versus #304: Champions League, Arsenal - Real Madrid & Dortmund - Inter",
+     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/131049865/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F20ab7033-e858-3d6d-1569-5813728e9fa2.m4a",
+     "publishedAt": "2026-12-09T23:51:12.000Z",
+     "durationSec": 5462,
+     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
+     "description": "E mërkura e Champions League vjen me dy ndeshje emocionuese, Arsenal - Real Madrid dhe Dortmund - Inter. Komentojmë sfidat e mbrëmjes dhe parashikojmë çfarë na pret në fundjavë. 0:00 Champions 1:27:17 Parashikime",
+     "episodeNumber": 304,
+     "seasonNumber": 4
+    },
+    {
      "id": "1849137636:aeacdff2-2cce-4649-8019-9b5a9c4bacf5",
      "title": "Versus #303: Champions League, Barcelona - Manchester City & Bayern - Slavia",
      "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/130977049/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F56be6f0e-bad1-a685-5f38-cb84a38de86c.m4a",
@@ -1078,17 +1089,6 @@
      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
      "description": "Rikthehemi live në Versus për komentet dhe analizat tona të fundjavës. Diskutojmë për ligat kryesore të Europës dhe japim parashikimet tona për sfidat në vijim. 0:00 Derbi 17:47 La Liga 1:14:22 Serie A 1:56:00 Premier League 2:25:49 Bayern 2:41:06 Parashikime 2:42:29 Fantazi",
      "episodeNumber": 285,
-     "seasonNumber": 4
-    },
-    {
-     "id": "1849137636:e1ab5bca-7564-4a2c-8393-1803699a0e92",
-     "title": "Versus #284: Rrahmani, Foda & Zhegrova, Bajram Shala zbulon sekretet e Kosovës",
-     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/127143565/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Feb11e1e0-fb17-a320-1d98-984c3f8aef4c.m4a",
-     "publishedAt": "2026-10-08T22:02:00.000Z",
-     "durationSec": 6889,
-     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
-     "description": "Përfaqësuesja e Kosovës është krenaria jonë dhe ka vëmendje maksimale për rrugëtimin e saj spektakolar. Bisedojmë me Bajram Shalën, menaxher i ekipit të \"Dardanëve\", për të zbuluar sekretet e vëllezërve. Në vijim, komentojmë edhe ngjarjet më pikante të javës nga arena ndërkombëtare. 0:00 Kosova 1:50:32 Parashikimet",
-     "episodeNumber": 284,
      "seasonNumber": 4
     }
    ]
@@ -2311,6 +2311,24 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26708",
+     "title": "Rama: Gati 102,5 mln euro nga IPARD III-Edicioni kryesor informativ 9/12/2026",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26708/rama-gati-1025-mln-euro-nga-ipard-iii-edicioni-kryesor-informativ-9-12-2026.mp3",
+     "publishedAt": "2026-12-09T17:25:30.000Z",
+     "durationSec": 411,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26694",
+     "title": "“Si Luizi…”/Aldo Prendushi rrëfen gjithçka rreth karrierës artistike, zbulon nëse do të jetë në BBV6",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26694/si-luizi-aldo-prendushi-rrefen-gjithcka-rreth-karrieres-artistike-zbulon-nese-do-te-jete-ne-bbv6.mp3",
+     "publishedAt": "2026-12-09T16:25:30.000Z",
+     "durationSec": 1667,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Lancio është një tjetër emision që ka nisur të transmetohet që në fillimet e Top Albania Radio. Qëllimi i këtij show radiofonik është promovimi i muzikës ndërkombëtare dhe asaj shqiptare."
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26693",
      "title": "House Nation 09/12/2026",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26693/house-nation-09-12-2026.mp3",
@@ -2471,24 +2489,6 @@
      "durationSec": 1394,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26661",
-     "title": "Si mund ta trajtojmë osteoperozën?! Ja se çfarë thotë mjekja…",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26661/si-mund-ta-trajtojme-osteoperozen-ja-se-cfare-thote-mjekja.mp3",
-     "publishedAt": "2026-12-07T11:56:49.000Z",
-     "durationSec": 1860,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Ky është një emision që ka për qëllim informacionin mjekësor për dëgjuesit në lidhje me simptomat e para të disa sëmundjeve dhe kurimin e tyre. Mënyra e rrëfimit të pacientëve sesi nisin simptomat e para në formën e rrëfimeve, vizitat tek mjeku, rrëfimet e mjekëve për dyshimet e tyre në lidhje me diagnozën e saktë, vendosja e saktë e diagnozës dhe fillimi i kurimit. Bashkëpunim me mjekë të njohur dhe personazhe të njohur të cilët kanë pasur eksperienca sëmundjesh. Ky emision ka si synim informi…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26644",
-     "title": "“Brezi i sotëm për libra është…”/Arta Marku rrëfen pozicionin e saj në Qendrën Kombëtare të Librit.",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26644/brezi-i-sotem-per-libra-eshte-arta-marku-rrefen-pozicionin-e-saj-ne-qendren-kombetare-te-librit.mp3",
-     "publishedAt": "2026-12-07T11:56:21.000Z",
-     "durationSec": 2747,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Kozeta Kurti, një nga “pioneret” e para të radiove private në Shqipëri, që në fund të viteve ‘90-të, kthehet në Top Albania Radio pas 17 vjetësh me “Back to the Beginning”. Ky format e nisi rrugëtimin edhe në 2020-ën, fiks në të njëjtën periudhë me pandeminë globale “Covid 19”-të, por me sa duket kjo është koha e duhur."
     }
    ]
   },
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 309
+   "fails": 310
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 250
+   "fails": 251
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 424
+   "fails": 425
   },
   {
    "id": "ubtcampus",
