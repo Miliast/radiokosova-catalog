@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T05:56:52.200Z",
+ "generatedAt": "2026-12-12T22:24:02.176Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -371,6 +371,15 @@
    "description": "Në podkastin e Radios Evropa e Lirë, 5 pyetje, një temë sqarohet me ndihmën e profesionistëve dhe ekspertëve, përmes përgjigjeve që kapin thelbin.",
    "episodes": [
     {
+     "id": "1859577019:https://www.evropaelire.org/a/arsyet-qytetaret-largohen-kosova/33917943.html",
+     "title": "A po ndryshojnë arsyet pse qytetarët largohen nga Kosova?",
+     "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/12/11/8931c2ab-7d1a-4a20-1c27-08df407f9918_hq.mp3",
+     "publishedAt": "2026-12-12T10:52:57.000Z",
+     "durationSec": 1758,
+     "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
+     "description": "Sipas të dhënave të regjistrimit të popullsisë të vitit 2024, bashkimi familjar renditet përpara punësimit si arsyeja më e shpeshtë e migrimit. Në podkastin 5 pyetje të Radios Evropa e Lirë, antropologu Tahir Latifi shpjegon çfarë tregojnë këto shifra për migrimin nga Kosova, pse të rinjtë e shohin të ardhmen jashtë vendit dhe si largimi i njerëzve në moshë pune mund ta përshpejtojë plakjen e popullsisë."
+    },
+    {
      "id": "1859577019:https://www.evropaelire.org/a/agon-ahmeti-kosova-be-arsimi/33913403.html",
      "title": "Pse Kosovës do t’i duheshin mbi 100 vjet për ta arritur mesataren e BE-së në arsim?",
      "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/12/04/5c4cb8b5-ad45-482d-8948-08df3ee82709_hq.mp3",
@@ -540,15 +549,6 @@
      "durationSec": 1829,
      "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
      "description": "Në podkastin 5 pyetje të Radios Evropa e Lirë, gazetarja Saranda Ramaj, thotë se reagimi i madh i qytetarëve ndaj fotografive nga Pediatria lidhet me faktin se ato nuk paraqesin vetëm një rast të veçantë, por një problem më të gjerë që pacientët e kanë përjetuar edhe në klinika të tjera."
-    },
-    {
-     "id": "1859577019:https://www.evropaelire.org/a/audio-podcast-dukagjin-popovci/33805804.html",
-     "title": "A po i çojnë studimet të rinjtë drejt punësimit apo vetëm drejt një diplome?",
-     "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/07/17/3b6af54d-37f8-4644-168c-08decad58b60_hq.mp3",
-     "publishedAt": "2026-07-18T09:59:35.000Z",
-     "durationSec": 1492,
-     "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
-     "description": "Në podkastin 5 Pyetje të Radios Evropa e Lirë, ish-zëvendësministri i Arsimit dhe eksperti i fushës, Dukagjin Pupovci, thotë se në Kosovë mungojnë analiza të mirëfillta për nevojat e tregut të punës."
     }
    ]
   },
@@ -3052,6 +3052,17 @@
    "description": "Garage Lock Podcast is part of the Garage Lock Label project, created by Eugent Bushpepa and Renis Gjoka",
    "episodes": [
     {
+     "id": "1720218634:e9e1b2bb-b844-4a79-adcf-18a03d6c8273",
+     "title": "Aleksandër Gjoka në Garage Lock",
+     "audioUrl": "https://anchor.fm/s/eebeae6c/podcast/play/131231506/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F8120b4c0-6480-ba13-959d-80ac69ed902d.mp3",
+     "publishedAt": "2026-12-12T11:20:32.000Z",
+     "durationSec": 6710,
+     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/39954739/39954739-1797074412343-a46bfc6cbd1a5.jpg",
+     "description": "Garage Lock Podcast, drejtuar nga Renis Gjoka dhe Eglein Laknori.",
+     "episodeNumber": 3,
+     "seasonNumber": 4
+    },
+    {
      "id": "1720218634:a9f1bcb8-dedf-472d-ad7c-381ff880e828",
      "title": "Saimir Korreshi në Garage Lock",
      "audioUrl": "https://anchor.fm/s/eebeae6c/podcast/play/130178318/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F531da0f8-00c4-e438-52f2-e75975ea7687.mp3",
@@ -3259,17 +3270,6 @@
      "description": "Garage Lock Podcast është pjesë e projektit Garage Lock Label, i krijuar nga Eugent Bushpepa dhe Renis Gjoka.",
      "episodeNumber": 3,
      "seasonNumber": 3
-    },
-    {
-     "id": "1720218634:4b6830a2-3244-4130-80e2-7d17169973b3",
-     "title": "Klajdi Musabelliu në Garage Lock",
-     "audioUrl": "https://anchor.fm/s/eebeae6c/podcast/play/110408934/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-29%2Fd4c85400-bc8f-96de-aba0-9da22c50c1f1.mp3",
-     "publishedAt": "2025-10-29T21:39:32.000Z",
-     "durationSec": 3868,
-     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/39954739/39954739-1761773858592-a3f265848de75.jpg",
-     "description": "Garage Lock Podcast është pjesë e projektit Garage Lock Label, i krijuar nga Eugent Bushpepa dhe Renis Gjoka.",
-     "episodeNumber": 2,
-     "seasonNumber": 3
     }
    ]
   }
@@ -3313,17 +3313,17 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 313
+   "fails": 314
   },
   {
    "id": "radiok4",
    "online": true,
-   "fails": 1
+   "fails": 0
   },
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 254
+   "fails": 255
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 428
+   "fails": 429
   },
   {
    "id": "ubtcampus",
