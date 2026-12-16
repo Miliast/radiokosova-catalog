@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T14:05:40.744Z",
+ "generatedAt": "2026-12-16T07:00:37.304Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -2311,6 +2311,15 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26741",
+     "title": "Shqipëria mbyll dy kapituj me BE-në. Kos: Duhet dialog…. 15/12/2026",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26741/shqiperia-mbyll-dy-kapituj-me-be-ne-kos-duhet-dialog-15-12-2026.mp3",
+     "publishedAt": "2026-12-15T20:41:45.000Z",
+     "durationSec": 356,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26738",
      "title": "Hetimi parlamentar i protestave, përplasje të forta në Kuvend!Edicioni kryesor informativ 14/12/2026",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26738/hetimi-parlamentar-i-protestave-perplasje-te-forta-ne-kuvendedicioni-kryesor-informativ-14-12-2026.mp3",
@@ -2478,15 +2487,6 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26692/jeta-e-sami-frasherit-si-baba-dhe-bashkeshort-perkthyesja-histori-tragjike-wake-up.mp3",
      "publishedAt": "2026-12-09T10:49:59.000Z",
      "durationSec": 1331,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26686",
-     "title": "Kirurgjia plastike tek DaVINCI, risitë që ofron prej më shumë se një dekade!/ Wake Up",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26686/kirurgjia-plastike-tek-davinci-risite-qe-ofron-prej-me-shume-se-nje-dekade-wake-up.mp3",
-     "publishedAt": "2026-12-09T10:49:06.000Z",
-     "durationSec": 1088,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
     }
@@ -3313,17 +3313,17 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 318
+   "fails": 319
   },
   {
    "id": "radiok4",
    "online": true,
-   "fails": 0
+   "fails": 1
   },
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 259
+   "fails": 260
   },
   {
    "id": "capitalfm",
@@ -3368,7 +3368,7 @@
   {
    "id": "radiovizioni",
    "online": false,
-   "fails": 4
+   "fails": 5
   },
   {
    "id": "aradio",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 433
+   "fails": 434
   },
   {
    "id": "ubtcampus",
