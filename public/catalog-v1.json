@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T16:20:43.175Z",
+ "generatedAt": "2026-12-18T21:13:06.144Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -2311,6 +2311,15 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26782",
+     "title": "Zgjerimi i BE, Eurobarometri: Kostoja për çdo qytetar është vetëm 5 euro në vit! 18/12/2026",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26782/zgjerimi-i-be-eurobarometri-kostoja-per-cdo-qytetar-eshte-vetem-5-euro-ne-vit-18-12-2026.mp3",
+     "publishedAt": "2026-12-18T19:14:34.000Z",
+     "durationSec": 441,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26779",
      "title": "Shifra marramendëse! 10 Artistët më të Paguar të vitit 2026.",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26779/shifra-marramendese-10-artistet-me-te-paguar-te-vitit-2026.mp3",
@@ -2478,15 +2487,6 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26738/hetimi-parlamentar-i-protestave-perplasje-te-forta-ne-kuvendedicioni-kryesor-informativ-14-12-2026.mp3",
      "publishedAt": "2026-12-14T16:25:28.000Z",
      "durationSec": 471,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26734",
-     "title": "Qeveria miraton bonusin e pensionistëve, afati deri më 30 qershor 2027! 11/12/2026",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26734/qeveria-miraton-bonusin-e-pensionisteve-afati-deri-me-30-qershor-2027-11-12-2026.mp3",
-     "publishedAt": "2026-12-11T17:40:13.000Z",
-     "durationSec": 351,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
     }
@@ -3313,17 +3313,17 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 328
+   "fails": 329
   },
   {
    "id": "radiok4",
    "online": true,
-   "fails": 0
+   "fails": 1
   },
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 269
+   "fails": 270
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 443
+   "fails": 444
   },
   {
    "id": "ubtcampus",
@@ -3403,7 +3403,7 @@
   {
    "id": "radiodeqani",
    "online": true,
-   "fails": 0
+   "fails": 1
   },
   {
    "id": "radiokoha",
