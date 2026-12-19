@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T06:24:52.844Z",
+ "generatedAt": "2026-12-19T13:20:51.341Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -371,6 +371,15 @@
    "description": "Në podkastin e Radios Evropa e Lirë, 5 pyetje, një temë sqarohet me ndihmën e profesionistëve dhe ekspertëve, përmes përgjigjeve që kapin thelbin.",
    "episodes": [
     {
+     "id": "1859577019:https://www.evropaelire.org/a/ajri-ndotur-rreziqet-shendeti/33923348.html",
+     "title": "Çfarë rreziqesh për shëndetin sjell ekspozimi afatgjatë ndaj ajrit të ndotur?",
+     "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/12/18/f4d8ae28-3e69-4f1b-d294-08df5c3dd137_hq.mp3",
+     "publishedAt": "2026-12-19T10:48:38.000Z",
+     "durationSec": 1409,
+     "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
+     "description": "Ajri i ndotur që thithim çdo ditë mund të lërë pasoja afatgjata në shëndetin tonë. Ekspozimi ndaj grimcave PM2.5 lidhet me sëmundje të frymëmarrjes dhe të sistemit kardiovaskular, si dhe me rrezik të shtuar për zhvillimin e kancerit të mushkërive. Në podkastin 5 pyetje, Antigona Ukëhaxhaj nga IKSHPK-ja shpjegon se si ndikon ndotja në organizmin tonë, me çfarë rreziqesh përballen banorët pranë termocentraleve dhe si mund ta sjellim, pa e kuptuar, ajrin e ndotur edhe brenda shtëpive tona."
+    },
+    {
      "id": "1859577019:https://www.evropaelire.org/a/arsyet-qytetaret-largohen-kosova/33917943.html",
      "title": "A po ndryshojnë arsyet pse qytetarët largohen nga Kosova?",
      "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/12/11/8931c2ab-7d1a-4a20-1c27-08df407f9918_hq.mp3",
@@ -540,15 +549,6 @@
      "durationSec": 1307,
      "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
      "description": "Rreth 20 persona humbën jetën në vendin e punës gjatë vitit 2025, ndërsa mbi dhjetë raste me fatalitet janë regjistruar deri më tani këtë vit, sipas të dhënave të Inspektoratit Qendror të Punës."
-    },
-    {
-     "id": "1859577019:https://www.evropaelire.org/a/investime-renovime-shtreter-qkuk/33812451.html",
-     "title": "Nga investimet në renovime te shtretërit e prishur: Çfarë po dështon në QKUK?",
-     "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/07/24/8ffa13ea-4f20-4ff5-43e3-08decacf94d0_hq.mp3",
-     "publishedAt": "2026-07-25T09:55:59.000Z",
-     "durationSec": 1829,
-     "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
-     "description": "Në podkastin 5 pyetje të Radios Evropa e Lirë, gazetarja Saranda Ramaj, thotë se reagimi i madh i qytetarëve ndaj fotografive nga Pediatria lidhet me faktin se ato nuk paraqesin vetëm një rast të veçantë, por një problem më të gjerë që pacientët e kanë përjetuar edhe në klinika të tjera."
     }
    ]
   },
@@ -3052,6 +3052,17 @@
    "description": "Garage Lock Podcast is part of the Garage Lock Label project, created by Eugent Bushpepa and Renis Gjoka",
    "episodes": [
     {
+     "id": "1720218634:930088ac-3cda-41a3-9563-ae541d846a57",
+     "title": "Salsano Rrapi në Garage Lock",
+     "audioUrl": "https://anchor.fm/s/eebeae6c/podcast/play/131758545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fd4dd6ee2-c96d-1338-0440-e080859f78d8.mp3",
+     "publishedAt": "2026-12-19T11:49:59.000Z",
+     "durationSec": 4651,
+     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/39954739/39954739-1797680949786-b729eacae03438.jpg",
+     "description": "Garage Lock Podcast, drejtuar nga Renis Gjoka dhe Eglein Laknori.",
+     "episodeNumber": 4,
+     "seasonNumber": 4
+    },
+    {
      "id": "1720218634:e9e1b2bb-b844-4a79-adcf-18a03d6c8273",
      "title": "Aleksandër Gjoka në Garage Lock",
      "audioUrl": "https://anchor.fm/s/eebeae6c/podcast/play/131231506/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F8120b4c0-6480-ba13-959d-80ac69ed902d.mp3",
@@ -3259,17 +3270,6 @@
      "description": "Garage Lock Podcast është pjesë e projektit Garage Lock Label, i krijuar nga Eugent Bushpepa dhe Renis Gjoka.",
      "episodeNumber": 4,
      "seasonNumber": 3
-    },
-    {
-     "id": "1720218634:4fa2e66f-f235-42bf-b914-f0303949f551",
-     "title": "Erand Sojli në Garage Lock",
-     "audioUrl": "https://anchor.fm/s/eebeae6c/podcast/play/110852687/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-7%2Fb09f395a-4bab-2556-9373-adb565423c06.mp3",
-     "publishedAt": "2025-11-07T18:46:20.000Z",
-     "durationSec": 4371,
-     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/39954739/39954739-1762540994443-a94e2b75832b.jpg",
-     "description": "Garage Lock Podcast është pjesë e projektit Garage Lock Label, i krijuar nga Eugent Bushpepa dhe Renis Gjoka.",
-     "episodeNumber": 3,
-     "seasonNumber": 3
     }
    ]
   }
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 331
+   "fails": 332
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 272
+   "fails": 273
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 446
+   "fails": 447
   },
   {
    "id": "ubtcampus",
@@ -3403,7 +3403,7 @@
   {
    "id": "radiodeqani",
    "online": false,
-   "fails": 3
+   "fails": 4
   },
   {
    "id": "radiokoha",
