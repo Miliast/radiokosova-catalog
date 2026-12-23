@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T02:32:25.190Z",
+ "generatedAt": "2026-12-23T10:20:48.673Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -2311,6 +2311,24 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26833",
+     "title": "“Politika si vallja, duhet të rrish aq sa të ka hije”/Sali Shehu: Rama mendon se është Ylli Polar…",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26833/politika-si-vallja-duhet-te-rrish-aq-sa-te-ka-hije-sali-shehu-rama-mendon-se-eshte-ylli-polar.mp3",
+     "publishedAt": "2026-12-23T09:37:28.000Z",
+     "durationSec": 2048,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Çdo gjë që ndodh rreth e qark nesh, drejtëpërdrejtë nga kryeqyteti. Revista ditore e ndodhive brenda dhe jashtë vendit vjen e trajtuar 360 gradë nga Top Albania Radio me të ftuar në studio, lidhje direkte dhe komunikim direkt me dëgjuesit përmes rrjeteve sociale."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26829",
+     "title": "Skleroza multiple, jo më diagnozë pa shpresë &#8211; Shëndet me Almën",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26829/skleroza-multiple-jo-me-diagnoze-pa-shprese-shendet-me-almen.mp3",
+     "publishedAt": "2026-12-23T09:36:23.000Z",
+     "durationSec": 2094,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Një podcast për shëndetin, ndryshe nga të tjerët! &#8220;Shëndet me Almën&#8221; sjell për ju informacion të saktë, me gjuhë të thjeshtë për shëndetin dhe mirëqenien. Çdo të hënë, gazetarja Alma Demiraj me një karrierë të gjatë në fushën e shëndetësisë, do të diskutojë me mjekë profesionistë shqiptarë dhe të huaj tema që na prekin në jetën e përditshme; që nga zemra te diabeti, nga ushqyerja te shëndeti mendor. Informimi i saktë është hapi i parë për një jetë të shëndetshme."
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26831",
      "title": "Kuvendi, socialistët miratojnë ndryshimet për zëvendësimin e Veliajt. 22/12/2026",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26831/kuvendi-socialistet-miratojne-ndryshimet-per-zevendesimin-e-veliajt-22-12-2026.mp3",
@@ -2471,24 +2489,6 @@
      "durationSec": 517,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Mateo Kadriu sjell “Top Tech,” një emision dedikuar risive dhe trendeve më të fundit në botën e teknologjisë, që do të transmetohet ekskluzivisht në Top Albania Radio, YouTube dhe në social media. Me një qasje informuese dhe argëtuese, ky emision shërben si një dritare drejt të ardhmes dixhitale."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26800",
-     "title": "“Pasó” 18 Dhjetor/ UEFA, Egnatia përballë serbëve? Mou-Endrick plas lufta në Madrid",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26800/paso-18-dhjetor-uefa-egnatia-perballe-serbeve-mou-endrick-plas-lufta-ne-madrid.mp3",
-     "publishedAt": "2026-12-21T17:08:09.000Z",
-     "durationSec": 2568,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Emisioni më i kërkuar nga të gjithë fanatikët e sportit. Glent Nallbani, Edi Manushi, Redi Jupi, Lorenc Jemini dhe Gëzim Sinemati mendojnë për të gjithë ju dashamirës të futbollit duke sjellë “Pasó”, emisionin që do t’ju ndjekë çdo të premte në frekuencën e radios tuaj të preferuar, vetëm në Top Albania Radio. Një program sportiv prej 120 minutash i rikthehet informacionit dedikuar sportit çdo javë. Konceptuar si një emision info-argëtues, informohuni mbi faktet, njihuni me protagonistët dhe që…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26799",
-     "title": "Nga djali që këndonte fshehurazi te ikona e muzikës italiane, historia e Marco Mengonit përtej famës",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26799/nga-djali-qe-kendonte-fshehurazi-te-ikona-e-muzikes-italiane-historia-e-marco-mengonit-pertej-fames.mp3",
-     "publishedAt": "2026-12-21T17:04:14.000Z",
-     "durationSec": 2167,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Top Albania Radio vjen me një speciale, që premton të sjellë më pranë publikut shqiptar artistët më të famshëm të muzikës botërore. Ky emision do të jetë një udhëtim muzikor përmes karrierës, këngëve dhe momenteve më të rëndësishme të ikonave ndërkombëtare të muzikës."
     }
    ]
   },
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 347
+   "fails": 348
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 288
+   "fails": 289
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 462
+   "fails": 463
   },
   {
    "id": "ubtcampus",
@@ -3403,7 +3403,7 @@
   {
    "id": "radiodeqani",
    "online": false,
-   "fails": 19
+   "fails": 20
   },
   {
    "id": "radiokoha",
