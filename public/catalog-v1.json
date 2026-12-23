@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T10:20:48.673Z",
+ "generatedAt": "2026-12-23T17:56:48.105Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -2311,6 +2311,24 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26836",
+     "title": "House Nation 23/12/2026",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26836/house-nation-23-12-2026.mp3",
+     "publishedAt": "2026-12-23T13:00:00.000Z",
+     "durationSec": 2981,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Programi legjendë i muzikës elektronike vjen në Top Albania Radio me Dj që bëri historinë 20 vjeçare, Dori Dj. Bëhuni pjesë e Party-t më shpërthyese ku nuk keni nevojë për biletë, vjen aty ku jeni."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26834",
+     "title": "Sara Hoxha rrëfen zhgënjimet dhe raportin me ish-vjehrrën/ Selin për Gimbo: “E kam projektuar si&#8230;&#8221;",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26834/sara-hoxha-rrefen-zhgenjimet-dhe-raportin-me-ish-vjehrren-selin-per-gimbo-e-kam-projektuar-si.mp3",
+     "publishedAt": "2026-12-23T11:58:01.000Z",
+     "durationSec": 4450,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Politika dhe aktualiteti, të para ndryshe. Shkundja sarkastike e realitetit politik dhe social që jetojmë me një prej figurave më të pëlqyera të humorit shqiptar si edhe një prej personazheve më të dashura të televizionit. Pse Shqipëria është kjo që është, pse shqiptarët janë siç janë, një vështrim plot humor mbi jetën që bëjmë që do t’ju sjellë gjendje të mirë shpirtërore përpara se të mbyllni ditën tuaj."
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26833",
      "title": "“Politika si vallja, duhet të rrish aq sa të ka hije”/Sali Shehu: Rama mendon se është Ylli Polar…",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26833/politika-si-vallja-duhet-te-rrish-aq-sa-te-ka-hije-sali-shehu-rama-mendon-se-eshte-ylli-polar.mp3",
@@ -2471,24 +2489,6 @@
      "durationSec": 2962,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "“Përtej Topit” me Françeska Rustem është një podkast që shkon përtej asaj që shohim nga një personalitet në ekran. Përmes bisedave “pa doreza” me personazhe nga sporti, arti, media dhe biznesi, do të zbulojmë çfarë fshihet pas suksesit, famës dhe imazhit të tyre publik."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26802",
-     "title": "“Mommy Makeover” ndërhyrja estetike që po bëhet trend edhe në Shqipëri…",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26802/mommy-makeover-nderhyrja-estetike-qe-po-behet-trend-edhe-ne-shqiperi.mp3",
-     "publishedAt": "2026-12-21T17:11:45.000Z",
-     "durationSec": 1550,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Ky është një emision që ka për qëllim informacionin mjekësor për dëgjuesit në lidhje me simptomat e para të disa sëmundjeve dhe kurimin e tyre. Mënyra e rrëfimit të pacientëve sesi nisin simptomat e para në formën e rrëfimeve, vizitat tek mjeku, rrëfimet e mjekëve për dyshimet e tyre në lidhje me diagnozën e saktë, vendosja e saktë e diagnozës dhe fillimi i kurimit. Bashkëpunim me mjekë të njohur dhe personazhe të njohur të cilët kanë pasur eksperienca sëmundjesh. Ky emision ka si synim informi…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26801",
-     "title": "AI po thyen kodet e sigurisë, na përgjon me kufje &#038; syze/Çfarë po ndodh dhe a duhet të frikësohemi?!",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26801/ai-po-thyen-kodet-e-sigurise-na-pergjon-me-kufje-syze-cfare-po-ndodh-dhe-a-duhet-te-frikesohemi.mp3",
-     "publishedAt": "2026-12-21T17:10:06.000Z",
-     "durationSec": 517,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Mateo Kadriu sjell “Top Tech,” një emision dedikuar risive dhe trendeve më të fundit në botën e teknologjisë, që do të transmetohet ekskluzivisht në Top Albania Radio, YouTube dhe në social media. Me një qasje informuese dhe argëtuese, ky emision shërben si një dritare drejt të ardhmes dixhitale."
     }
    ]
   },
@@ -3313,17 +3313,17 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 348
+   "fails": 349
   },
   {
    "id": "radiok4",
    "online": true,
-   "fails": 0
+   "fails": 1
   },
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 289
+   "fails": 290
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 463
+   "fails": 464
   },
   {
    "id": "ubtcampus",
@@ -3403,7 +3403,7 @@
   {
    "id": "radiodeqani",
    "online": false,
-   "fails": 20
+   "fails": 21
   },
   {
    "id": "radiokoha",
