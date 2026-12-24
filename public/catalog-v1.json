@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T18:53:32.664Z",
+ "generatedAt": "2026-12-24T23:33:12.459Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -872,6 +872,17 @@
    "description": "Podcast i parë nga një media sportive në Shqipëri. Duele opinionesh nga Antoni, Denisi dhe Ndriçimi; me të ftuar të njohur dhe tifozë të zakonshëm nga komuniteti ynë sportiv.",
    "episodes": [
     {
+     "id": "1849137636:cb0825fb-ee44-4e6d-86bc-0a9e61ab0ce1",
+     "title": "Versus #308: Christmas Chat, pengmarrje me pyetje-përgjigje dhe diskutim live",
+     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/132163343/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Fd4e85124-c4e9-e313-0160-f8d9c55bfe63.m4a",
+     "publishedAt": "2026-12-24T23:10:19.000Z",
+     "durationSec": 7706,
+     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
+     "description": "Episod ndryshe në natën e Krishtlindjes: bisedojmë së bashku në live chat pa asnjë temë të fiksuar. Ju pyesni, por edhe përgjigjeni kur ne bëjmë pyetje për ju. Diskutim i lirë, batuta, provokime dhe ide.",
+     "episodeNumber": 308,
+     "seasonNumber": 4
+    },
+    {
      "id": "1849137636:2b01471b-6731-4486-86bf-cab6d29fd6c4",
      "title": "Versus #307: Barcelona, Bayern, Inter & Juventus - komentojmë fundjavën",
      "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/131901375/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fcf68dfc2-6154-915b-7bca-17ea64af56c6.m4a",
@@ -1078,17 +1089,6 @@
      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
      "description": "Komentojmë ndeshjet e mesjavës në Itali, Angli dhe Gjermani. Milan për turp, Inter me fat, Bayern \"tenistik\". Analiza dhe parashikime për fundjavën. 0:00 Serie A 1:48:52 Premier League 2:04:08 La Liga 2:11:14 Bundesliga 2:18:19 Parashikime 2:21:57 Superliga Shqiptare",
      "episodeNumber": 289,
-     "seasonNumber": 4
-    },
-    {
-     "id": "1849137636:0bf6819f-6067-4881-9c2a-9a55213d1c6a",
-     "title": "Versus #288: \"Topi i Artë\", reagimet live nga ADN",
-     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/128143088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-26%2Fe2dca589-a3d3-7af0-d693-dc71a6263e9e.m4a",
-     "publishedAt": "2026-10-26T23:11:20.000Z",
-     "durationSec": 7372,
-     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
-     "description": "Komentojmë live ceremoninë e \"Topit të Artë\". Batuta, statistika dhe gjithçka që ndodh në Londër, aty ku do të kurorëzohet më i miri i vitit.",
-     "episodeNumber": 288,
      "seasonNumber": 4
     }
    ]
@@ -2497,7 +2497,7 @@
    "title": "Orët | Top Albania Radio",
    "author": "Top Albania Radio",
    "feedUrl": "https://podcasts.topalbaniaradio.com/feed/podcast/oret/",
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
    "genre": "True Crime",
    "description": "Një histori e pathënë zhduket në harresë. Një histori e vërtetë që thuhet shndërrohet në të pavdekshme. Mbulimi mediatik i ngjarjeve shokuese që ndodhin në Shqipëri rrallëherë i jep zë personave të afektuar. Audienca përtyp një koktejl lajmesh ditore e shpeshherë humb aftësinë për të analizuar një ngjarje imtësisht. Në një botë ku ne dëgjojmë me qëllim që të përgjigjemi, duhet së pari të dëgjojmë me qëlim që të kuptojmë. Shqipëria jonë e vogël në sipërfaqe, është aq e madhe dhe e mbushur me histori shokuese sa nga njëra anë duket sikur ne vetë vendosim “të bëjmë një sy qorr”, si për të mohuar ekzistencën e fenomeneve të prapambetura e ngjarjeve rrënqethëse që na mbushin me frikë. Por për të njohur një vend, e mbi të gjitha për të kuptuar një shoqëri, duhet të shohim të dyja anët e monedhës. Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të …",
    "episodes": [
@@ -2507,7 +2507,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/6604/skllaveria-moderne-oret.mp3",
      "publishedAt": "2022-10-24T12:54:06.000Z",
      "durationSec": 1113,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2516,7 +2516,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/6480/ndikimi-i-varesive-te-vartesit-dhe-jo-vetem-oret.mp3",
      "publishedAt": "2022-10-17T11:21:00.000Z",
      "durationSec": 1040,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Ndikimi i varësive te vartësit dhe jo vetëm! | ORËT"
     },
     {
@@ -2525,7 +2525,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/6376/a-ekziston-vertet-karma-oret.mp3",
      "publishedAt": "2022-10-10T12:07:00.000Z",
      "durationSec": 978,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2534,7 +2534,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/6245/fiksimi-yne-me-personazhet-e-njohur-oret.mp3",
      "publishedAt": "2022-10-03T11:51:24.000Z",
      "durationSec": 905,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2543,7 +2543,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/6085/perdhunimi-dhe-pasojat-qe-le-ne-shoqeri-oret.mp3",
      "publishedAt": "2022-09-26T11:22:00.000Z",
      "durationSec": 965,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2552,7 +2552,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/5953/te-urrej-por-onlineoret.mp3",
      "publishedAt": "2022-09-19T14:25:47.000Z",
      "durationSec": 1013,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2561,7 +2561,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/5734/cfare-ndodh-me-ne-pasi-vdesim-oret.mp3",
      "publishedAt": "2022-08-15T12:28:52.000Z",
      "durationSec": 1099,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2570,7 +2570,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/5652/fenomeni-i-divorcit-ne-shoqeri-oret.mp3",
      "publishedAt": "2022-08-08T12:32:36.000Z",
      "durationSec": 1116,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2579,7 +2579,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/5570/homoseksualiteti-ne-shqiperi-ilegalizmi-i-kesaj-marredhenie-dhe-paragjykimi.mp3",
      "publishedAt": "2022-08-01T13:49:54.000Z",
      "durationSec": 1648,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2588,7 +2588,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/5497/fenomeni-i-abortit.mp3",
      "publishedAt": "2022-07-25T13:23:28.000Z",
      "durationSec": 2496,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2597,7 +2597,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/5383/skena-e-pare-erotike-erotizmi-ne-letersine-shqiptare-dhe-jo-vetem.mp3",
      "publishedAt": "2022-07-18T13:30:56.000Z",
      "durationSec": 1403,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2606,7 +2606,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/5284/edea-sjell-kujtimet-me-te-atin-e-saj-te-ndjere-gent-demaliaj.mp3",
      "publishedAt": "2022-07-11T13:54:53.000Z",
      "durationSec": 1407,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Dilema e kohëve moderne nuk është të jesh a të mos jesh, por të dish a të mos dish. Përpara se të kërkojmë ndryshim duhet të reflektojmë mbi ato problematika që na tërheqin poshtë. E përpara se të anashkalojmë cdo ngjarje që na lë një shije të hidhur, si fillim duhet të dëgjojmë me shpresën se një ditë do arrijmë të kuptojmë. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa."
     },
     {
@@ -2615,7 +2615,7 @@
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/5054/oret-promo-top-albania-radio.wav",
      "publishedAt": "2022-06-25T10:50:55.000Z",
      "durationSec": 17,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/f3/8b/42f38b63-17a4-3cfe-8907-552bcba1e9dc/mza_6538381678180189846.jpg/600x600bb.jpg",
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/16/97/8316976e-8489-a3ce-fe5a-b06e662b5cf2/mza_7959249758451245929.jpg/600x600bb.jpg",
      "description": "Një histori e pathënë zhduket në harresë. Një histori e vërtetë që thuhet shndërrohet në të pavdekshme. Mbulimi mediatik i ngjarjeve shokuese që ndodhin në Shqipëri rrallëherë i jep zë personave të afektuar. Orët do tentojë të hedhi dritë mbi historitë e vërteta të krimit, rrëmbimeve e fenomeneve kulturore që e lënë Shqipërinë tonë në vend, e shpesh e kthejnë disa hapa mbrapa. Intervistat me viktimat e ngjarjeve më të bujshme do t’i rikthejnë rëndësinë e humbur historive të vërteta e mbi të gji…"
     }
    ]
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 353
+   "fails": 354
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 294
+   "fails": 295
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 468
+   "fails": 469
   },
   {
    "id": "ubtcampus",
