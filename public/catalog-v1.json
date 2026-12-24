@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T03:24:58.327Z",
+ "generatedAt": "2026-12-24T11:39:25.740Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -2311,6 +2311,42 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26841",
+     "title": "“T’i vijë TURP, nëse i dashuri im…”, Elijona kritikon ashpër Benardin, debaton me Mateon për Kejsin",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26841/ti-vije-turp-nese-i-dashuri-im-elijona-kritikon-ashper-benardin-debaton-me-mateon-per-kejsin.mp3",
+     "publishedAt": "2026-12-24T11:22:07.000Z",
+     "durationSec": 1960,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Ajo që ndodh në shtëpinë e “Big Brother VIP”, padyshim që është më e ndjekura e më e komentuara në rrjetet sociale, si edhe në jetën e përditshme. Në lidhje me audiencën shumë të madhe të këtij spektakli ka mendime të ndryshme. Suksesi ka kaluar kufijtë e një spektakli në ekranin e televizorit e tani jemi përballë një fenomeni social që mund të quhet edhe si “Big Brother Mania”."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26840",
+     "title": "Arsidi po përdor strategjinë e Luizit, përplasen moderatorët!/Juela: “Gëzoj respekt edhe për Selin”",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26840/arsidi-po-perdor-strategjine-e-luizit-perplasen-moderatoret-juela-gezoj-respekt-edhe-per-selin.mp3",
+     "publishedAt": "2026-12-24T11:21:18.000Z",
+     "durationSec": 3485,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Një emision ku, si asnjëherë më parë, mendimet dhe fjalët vijnë si në jetë, të pacensuruara… Mirë, ndoshta pak të censuruara. “Pardon My French” nga Jonida Aliçkolli, Niko Komani dhe Aulona Musta, ku e vetmja gjë që nuk dinë të bëjnë është të flasin frëngjisht!"
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26846",
+     "title": "Panairi i 29-të i Librit çelet sot. Autorja rrëfen mbi romanin “Qielli mbajti frymën” / Wake Up",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26846/panairi-i-29-te-i-librit-celet-sot-autorja-rrefen-mbi-romanin-qielli-mbajti-frymen-wake-up.mp3",
+     "publishedAt": "2026-12-24T11:05:37.000Z",
+     "durationSec": 1086,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26845",
+     "title": "50% e fëmijëve që janë me ADHD, mjekja: Kanë edhe me çrregullime të tjera!/ Wake Up",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26845/50-e-femijeve-qe-jane-me-adhd-mjekja-kane-edhe-me-crregullime-te-tjera-wake-up.mp3",
+     "publishedAt": "2026-12-24T11:04:45.000Z",
+     "durationSec": 1162,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26836",
      "title": "House Nation 23/12/2026",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26836/house-nation-23-12-2026.mp3",
@@ -2327,6 +2363,15 @@
      "durationSec": 4450,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Politika dhe aktualiteti, të para ndryshe. Shkundja sarkastike e realitetit politik dhe social që jetojmë me një prej figurave më të pëlqyera të humorit shqiptar si edhe një prej personazheve më të dashura të televizionit. Pse Shqipëria është kjo që është, pse shqiptarët janë siç janë, një vështrim plot humor mbi jetën që bëjmë që do t’ju sjellë gjendje të mirë shpirtërore përpara se të mbyllni ditën tuaj."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26835",
+     "title": "“Po përdor djemtë”, Elijona “godet” Françeskën, përplasen Selin &#038; Mateo: Egzona Ademi futet në BBV?",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26835/po-perdor-djemte-elijona-godet-francesken-perplasen-selin-mateo-egzona-ademi-futet-ne-bbv.mp3",
+     "publishedAt": "2026-12-23T09:42:00.000Z",
+     "durationSec": 1881,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Ajo që ndodh në shtëpinë e “Big Brother VIP”, padyshim që është më e ndjekura e më e komentuara në rrjetet sociale, si edhe në jetën e përditshme. Në lidhje me audiencën shumë të madhe të këtij spektakli ka mendime të ndryshme. Suksesi ka kaluar kufijtë e një spektakli në ekranin e televizorit e tani jemi përballë një fenomeni social që mund të quhet edhe si “Big Brother Mania”."
     },
     {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26833",
@@ -2444,51 +2489,6 @@
      "durationSec": 631,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26807",
-     "title": "BYD Global zyrtarisht në Shqipëri me “Dream Auto Tirana, CG”, sjell modelet më të fundit/ Wake Up",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26807/byd-global-zyrtarisht-ne-shqiperi-me-dream-auto-tirana-cg-sjell-modelet-me-te-fundit-wake-up.mp3",
-     "publishedAt": "2026-12-21T17:30:31.000Z",
-     "durationSec": 1198,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26806",
-     "title": "Selected By Dori Dj 20/12/2026 &#8211; Part 2",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26806/selected-by-dori-dj-20-12-2026-part-2.mp3",
-     "publishedAt": "2026-12-21T17:18:18.000Z",
-     "durationSec": 2836,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Përzgjedhur nga Dee Jay-it e Top Albania Radios, mbrëmja e të dielës është e gjitha për t’u shijiuar. Java mbyllet me muzikë të mirë dhe përzgjidhet nga DJ resident të Top Albania Radio."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26805",
-     "title": "Selected By Dori Dj 20/12/2026 &#8211; Part 1",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26805/selected-by-dori-dj-20-12-2026-part-1.mp3",
-     "publishedAt": "2026-12-21T17:17:10.000Z",
-     "durationSec": 2933,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Përzgjedhur nga Dee Jay-it e Top Albania Radios, mbrëmja e të dielës është e gjitha për t’u shijiuar. Java mbyllet me muzikë të mirë dhe përzgjidhet nga DJ resident të Top Albania Radio."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26804",
-     "title": "Nga destinacioni i Lapland te udhëtimet e Kledi Bahitit në botë &#8211; Trip Top 20/12/2026",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26804/nga-destinacioni-i-lapland-te-udhetimet-e-kledi-bahitit-ne-bote-trip-top-20-12-2026.mp3",
-     "publishedAt": "2026-12-21T17:15:00.000Z",
-     "durationSec": 3792,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Trip Top është një udhëtim radiofonik përtej hartave turistike. Çdo episod sjell destinacione, histori dhe kultura nga e gjithë bota. I ndërtuar si një eksperiencë audio 360°, me storytelling nga vendi në fokus, muzikë karakteristike, sugjerime autentike dhe biseda inspiruese me të ftuar VIP që ndajnë marrëdhënien e tyre me udhëtimet dhe aventurat."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26803",
-     "title": "Janë takuar? Ndarja me Elijona Binakaj, ‘zbërthehet’ Klodian Mihaj, një mesazh për të…",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26803/jane-takuar-ndarja-me-elijona-binakaj-zberthehet-klodian-mihaj-nje-mesazh-per-te.mp3",
-     "publishedAt": "2026-12-21T17:13:31.000Z",
-     "durationSec": 2962,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "“Përtej Topit” me Françeska Rustem është një podkast që shkon përtej asaj që shohim nga një personalitet në ekran. Përmes bisedave “pa doreza” me personazhe nga sporti, arti, media dhe biznesi, do të zbulojmë çfarë fshihet pas suksesit, famës dhe imazhit të tyre publik."
     }
    ]
   },
@@ -3313,17 +3313,17 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 351
+   "fails": 352
   },
   {
    "id": "radiok4",
    "online": true,
-   "fails": 0
+   "fails": 1
   },
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 292
+   "fails": 293
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 466
+   "fails": 467
   },
   {
    "id": "ubtcampus",
