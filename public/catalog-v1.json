@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T07:25:47.434Z",
+ "generatedAt": "2026-12-26T14:57:24.672Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -371,6 +371,15 @@
    "description": "Në podkastin e Radios Evropa e Lirë, 5 pyetje, një temë sqarohet me ndihmën e profesionistëve dhe ekspertëve, përmes përgjigjeve që kapin thelbin.",
    "episodes": [
     {
+     "id": "1859577019:https://www.evropaelire.org/a/siguria-gjykata-kosova/33927227.html",
+     "title": "Çfarë sigurie ka në gjykatat e Kosovës?",
+     "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/12/24/0d618c56-9517-4bc5-d438-08df5c3dd137_hq.mp3",
+     "publishedAt": "2026-12-26T11:08:59.000Z",
+     "durationSec": 1714,
+     "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
+     "description": "Vrasja në Gjykatën në Malishevë ka rikthyer vëmendjen te siguria në gjykatat e Kosovës. Mungesa e pajisjeve adekuate për kontrolle dhe bashkërendimi jo i mjaftueshëm ndërmjet institucioneve janë disa nga problemet që evidenton Flamur Kabashi, hulumtues në Institutin e Kosovës për Drejtësi (IKD), në podkastin 5 pyetje të Radios Evropa e Lirë. Ai kërkon masa më të forta për garantimin e sigurisë së gjyqtarëve, punonjësve të gjykatave dhe palëve në procedura gjyqësore."
+    },
+    {
      "id": "1859577019:https://www.evropaelire.org/a/ajri-ndotur-rreziqet-shendeti/33923348.html",
      "title": "Çfarë rreziqesh për shëndetin sjell ekspozimi afatgjatë ndaj ajrit të ndotur?",
      "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/12/18/f4d8ae28-3e69-4f1b-d294-08df5c3dd137_hq.mp3",
@@ -540,15 +549,6 @@
      "durationSec": 1646,
      "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
      "description": "Përhapja e fruthit në Kosovë është në rritje. Rreth 100 raste janë konfirmuar që nga prilli, ndërsa ekspertët thonë se mosvaksinimi i fëmijëve është faktori kryesor i përhapjes. Në podkastin 5 pyetje, epidemiologia Edita Goranci paralajmëron për rrezikun deri në vdekje nga komplikimet që shkakton sëmundja."
-    },
-    {
-     "id": "1859577019:https://www.evropaelire.org/a/vdekje-vendi-punes-deshtimi-siguria/33819187.html",
-     "title": "Vdekjet në vendin e punës: Ku po dështon siguria e punëtorëve?",
-     "audioUrl": "https://rfe-audio-ns.akamaized.net/ko/2026/07/31/178cde66-2ded-46c7-450d-08decacf94d0_hq.mp3",
-     "publishedAt": "2026-08-01T10:00:39.000Z",
-     "durationSec": 1307,
-     "imageUrl": "https://gdb.rferl.org/b1c2a2ba-4b5a-47fc-9f1a-08de2bf6eb80_w3000_h3000_q85.png",
-     "description": "Rreth 20 persona humbën jetën në vendin e punës gjatë vitit 2025, ndërsa mbi dhjetë raste me fatalitet janë regjistruar deri më tani këtë vit, sipas të dhënave të Inspektoratit Qendror të Punës."
     }
    ]
   },
@@ -3313,17 +3313,17 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 359
+   "fails": 360
   },
   {
    "id": "radiok4",
    "online": true,
-   "fails": 1
+   "fails": 0
   },
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 300
+   "fails": 301
   },
   {
    "id": "capitalfm",
@@ -3382,8 +3382,8 @@
   },
   {
    "id": "radiozemra",
-   "online": false,
-   "fails": 2
+   "online": true,
+   "fails": 0
   },
   {
    "id": "radiostar",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 474
+   "fails": 475
   },
   {
    "id": "ubtcampus",
