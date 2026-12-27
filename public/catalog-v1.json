@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T05:56:52.809Z",
+ "generatedAt": "2026-12-27T13:32:44.129Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -3052,6 +3052,17 @@
    "description": "Garage Lock Podcast is part of the Garage Lock Label project, created by Eugent Bushpepa and Renis Gjoka",
    "episodes": [
     {
+     "id": "1720218634:c8480d8e-750b-410f-867b-a05f691c0e3c",
+     "title": "Luçjano Bardhi në Garage Lock",
+     "audioUrl": "https://anchor.fm/s/eebeae6c/podcast/play/132282312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F6e8387d7-16a6-1a73-78ae-d992ad6531ce.mp3",
+     "publishedAt": "2026-12-26T19:15:56.000Z",
+     "durationSec": 5301,
+     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/39954739/39954739-1798312518625-6761fecf5241f8.jpg",
+     "description": "Garage Lock Podcast, drejtuar nga Renis Gjoka dhe Eglein Laknori.",
+     "episodeNumber": 5,
+     "seasonNumber": 4
+    },
+    {
      "id": "1720218634:930088ac-3cda-41a3-9563-ae541d846a57",
      "title": "Salsano Rrapi në Garage Lock",
      "audioUrl": "https://anchor.fm/s/eebeae6c/podcast/play/131758545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fd4dd6ee2-c96d-1338-0440-e080859f78d8.mp3",
@@ -3259,17 +3270,6 @@
      "description": "Garage Lock Podcast është pjesë e projektit Garage Lock Label, i krijuar nga Eugent Bushpepa dhe Renis Gjoka.",
      "episodeNumber": 5,
      "seasonNumber": 3
-    },
-    {
-     "id": "1720218634:00469f68-0a83-41c4-a005-a30bdf0006d7",
-     "title": "Briz Musaraj në Garage Lock",
-     "audioUrl": "https://anchor.fm/s/eebeae6c/podcast/play/111308833/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-17%2F1391c734-2dbf-ff45-70c3-31224210e19a.mp3",
-     "publishedAt": "2025-11-17T17:21:09.000Z",
-     "durationSec": 4958,
-     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/39954739/39954739-1763399940647-4f87ce38acf56.jpg",
-     "description": "Garage Lock Podcast është pjesë e projektit Garage Lock Label, i krijuar nga Eugent Bushpepa dhe Renis Gjoka.",
-     "episodeNumber": 4,
-     "seasonNumber": 3
     }
    ]
   }
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 363
+   "fails": 364
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 304
+   "fails": 305
   },
   {
    "id": "capitalfm",
@@ -3387,13 +3387,13 @@
   },
   {
    "id": "radiostar",
-   "online": true,
-   "fails": 1
+   "online": false,
+   "fails": 2
   },
   {
    "id": "radio7",
    "online": false,
-   "fails": 478
+   "fails": 479
   },
   {
    "id": "ubtcampus",
