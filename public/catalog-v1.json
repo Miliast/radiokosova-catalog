@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T11:47:12.001Z",
+ "generatedAt": "2026-12-28T22:37:58.314Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -2311,6 +2311,60 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26897",
+     "title": "Rama: Me programin e ri të strehimit, mbështesim shtresën e mesme dhe të rinjtë!",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26897/rama-me-programin-e-ri-te-strehimit-mbeshtesim-shtresen-e-mesme-dhe-te-rinjte.mp3",
+     "publishedAt": "2026-12-28T18:13:04.000Z",
+     "durationSec": 619,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26895",
+     "title": "House Nation 28/12/2026",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26895/house-nation-28-12-2026.mp3",
+     "publishedAt": "2026-12-28T13:00:00.000Z",
+     "durationSec": 3012,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Hip Hop at it’s best. Top Albania Radio ka një traditë të transmetimit të Hip Hop-it që në fillimin e saj, atëhere kur kjo rrymë konsiderohej nga kritikët si denigrim i muzikës. Ky program sjell më të mirat e rrap-it të pa censuruara, dje dhe sot, duke zgjuar nostalgji dhe duke ju prezantuar hitet që do trondisin bokset e makinës tuaj, të miksuara nga Dj Keddos."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26894",
+     "title": "Hip Hop On Top 26/12/2026",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26894/hip-hop-on-top-26-12-2026.mp3",
+     "publishedAt": "2026-12-28T12:07:33.000Z",
+     "durationSec": 2768,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Hip Hop at it’s best. Top Albania Radio ka një traditë të transmetimit të Hip Hop-it që në fillimin e saj, atëhere kur kjo rrymë konsiderohej nga kritikët si denigrim i muzikës. Ky program sjell më të mirat e rrap-it të pa censuruara, dje dhe sot, duke zgjuar nostalgji dhe duke ju prezantuar hitet që do trondisin bokset e makinës tuaj, të miksuara nga Dj Keddos."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26891",
+     "title": "Kujdes/ Vetëm këto dy gjëra duhet të bëjmë në fundvit!/ Wake Up",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26891/kujdes-vetem-keto-dy-gjera-duhet-te-bejme-ne-fundvit-wake-up.mp3",
+     "publishedAt": "2026-12-28T12:05:55.000Z",
+     "durationSec": 1155,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26889",
+     "title": "PASO’ 25 Dhjetor. Bisedë me Indrit Fortuzin. Parashikimet e Superkompjuterit!",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26889/paso-25-dhjetor-bisede-me-indrit-fortuzin-parashikimet-e-superkompjuterit.mp3",
+     "publishedAt": "2026-12-28T12:03:27.000Z",
+     "durationSec": 2884,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Emisioni më i kërkuar nga të gjithë fanatikët e sportit. Glent Nallbani, Edi Manushi, Redi Jupi, Lorenc Jemini dhe Gëzim Sinemati mendojnë për të gjithë ju dashamirës të futbollit duke sjellë “Pasó”, emisionin që do t’ju ndjekë çdo të premte në frekuencën e radios tuaj të preferuar, vetëm në Top Albania Radio. Një program sportiv prej 120 minutash i rikthehet informacionit dedikuar sportit çdo javë. Konceptuar si një emision info-argëtues, informohuni mbi faktet, njihuni me protagonistët dhe që…"
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26877",
+     "title": "Nga premierat e Cineplexx tek filmat dhe serialet që nuk duhet t’i humbisni ditët e fundit të 2026!",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26877/nga-premierat-e-cineplexx-tek-filmat-dhe-serialet-qe-nuk-duhet-ti-humbisni-ditet-e-fundit-te-2026.mp3",
+     "publishedAt": "2026-12-28T12:02:37.000Z",
+     "durationSec": 583,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Për kinema-dashësit vjen një program i cili sjell kinemanë në 360 gradë. Filmat e rinj, ngjarjet e fundit nga protagonistët tuaj të preferuar, recensionet e filmave, shoqëruar nga kolonat zanore të paharrueshme që zgjojnë kujtime rrënqethëse."
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26875",
      "title": "Krishtlindja, mesazhe paqeje dhe solidariteti nga klerikët e politika!",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26875/krishtlindja-mesazhe-paqeje-dhe-solidariteti-nga-kleriket-e-politika.mp3",
@@ -2327,6 +2381,24 @@
      "durationSec": 2930,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Programi legjendë i muzikës elektronike vjen në Top Albania Radio me Dj që bëri historinë 20 vjeçare, Dori Dj. Bëhuni pjesë e Party-t më shpërthyese ku nuk keni nevojë për biletë, vjen aty ku jeni."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26873",
+     "title": "“2027 do jetë vit shumë i mirë për Kombëtaren”/Glent Nallbani: Do të ishte e jashtëzakonshme…",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26873/2027-do-jete-vit-shume-i-mire-per-kombetaren-glent-nallbani-do-te-ishte-e-jashtezakonshme.mp3",
+     "publishedAt": "2026-12-25T12:02:00.000Z",
+     "durationSec": 579,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Çdo gjë që ndodh rreth e qark nesh, drejtëpërdrejtë nga kryeqyteti. Revista ditore e ndodhive brenda dhe jashtë vendit vjen e trajtuar 360 gradë nga Top Albania Radio me të ftuar në studio, lidhje direkte dhe komunikim direkt me dëgjuesit përmes rrjeteve sociale."
+    },
+    {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26872",
+     "title": "“Zoti nuk na ka braktisur, është me ne”/ Akil Pano: Krishtlindja sjell shpresë, ka një shpëtimtar…",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26872/zoti-nuk-na-ka-braktisur-eshte-me-ne-akil-pano-krishtlindja-sjell-shprese-ka-nje-shpetimtar.mp3",
+     "publishedAt": "2026-12-25T11:05:00.000Z",
+     "durationSec": 490,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Çdo gjë që ndodh rreth e qark nesh, drejtëpërdrejtë nga kryeqyteti. Revista ditore e ndodhive brenda dhe jashtë vendit vjen e trajtuar 360 gradë nga Top Albania Radio me të ftuar në studio, lidhje direkte dhe komunikim direkt me dëgjuesit përmes rrjeteve sociale."
     },
     {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26871",
@@ -2417,78 +2489,6 @@
      "durationSec": 3485,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Një emision ku, si asnjëherë më parë, mendimet dhe fjalët vijnë si në jetë, të pacensuruara… Mirë, ndoshta pak të censuruara. “Pardon My French” nga Jonida Aliçkolli, Niko Komani dhe Aulona Musta, ku e vetmja gjë që nuk dinë të bëjnë është të flasin frëngjisht!"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26846",
-     "title": "Panairi i 29-të i Librit çelet sot. Autorja rrëfen mbi romanin “Qielli mbajti frymën” / Wake Up",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26846/panairi-i-29-te-i-librit-celet-sot-autorja-rrefen-mbi-romanin-qielli-mbajti-frymen-wake-up.mp3",
-     "publishedAt": "2026-12-24T11:05:37.000Z",
-     "durationSec": 1086,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26845",
-     "title": "50% e fëmijëve që janë me ADHD, mjekja: Kanë edhe me çrregullime të tjera!/ Wake Up",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26845/50-e-femijeve-qe-jane-me-adhd-mjekja-kane-edhe-me-crregullime-te-tjera-wake-up.mp3",
-     "publishedAt": "2026-12-24T11:04:45.000Z",
-     "durationSec": 1162,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Edhe këtë sezon “Wake Up”, programi i njëkohshëm radio-televiziv i “Top Channel” dhe “Top Albania Radio”, vjen në transmetim të drejtpërdrejtë çdo mëngjes në orën 7:00. Përmes informacioneve, intervistave, lojrave dhe muzikës, &#8220;Wake Up&#8221; fton shqiptarët brenda dhe jashtë vendit të zgjohen dhe ndërveprojnë me ekranin e Top Channel dhe valët e Top Albania Radio. Ky është viti i pestë që programi mban autorësinë dhe drejtimin e Blendi Salaj por risia e këtij sezoni janë Edea Demaliaj dh…"
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26836",
-     "title": "House Nation 23/12/2026",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26836/house-nation-23-12-2026.mp3",
-     "publishedAt": "2026-12-23T13:00:00.000Z",
-     "durationSec": 2981,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Programi legjendë i muzikës elektronike vjen në Top Albania Radio me Dj që bëri historinë 20 vjeçare, Dori Dj. Bëhuni pjesë e Party-t më shpërthyese ku nuk keni nevojë për biletë, vjen aty ku jeni."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26834",
-     "title": "Sara Hoxha rrëfen zhgënjimet dhe raportin me ish-vjehrrën/ Selin për Gimbo: “E kam projektuar si&#8230;&#8221;",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26834/sara-hoxha-rrefen-zhgenjimet-dhe-raportin-me-ish-vjehrren-selin-per-gimbo-e-kam-projektuar-si.mp3",
-     "publishedAt": "2026-12-23T11:58:01.000Z",
-     "durationSec": 4450,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Politika dhe aktualiteti, të para ndryshe. Shkundja sarkastike e realitetit politik dhe social që jetojmë me një prej figurave më të pëlqyera të humorit shqiptar si edhe një prej personazheve më të dashura të televizionit. Pse Shqipëria është kjo që është, pse shqiptarët janë siç janë, një vështrim plot humor mbi jetën që bëjmë që do t’ju sjellë gjendje të mirë shpirtërore përpara se të mbyllni ditën tuaj."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26835",
-     "title": "“Po përdor djemtë”, Elijona “godet” Françeskën, përplasen Selin &#038; Mateo: Egzona Ademi futet në BBV?",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26835/po-perdor-djemte-elijona-godet-francesken-perplasen-selin-mateo-egzona-ademi-futet-ne-bbv.mp3",
-     "publishedAt": "2026-12-23T09:42:00.000Z",
-     "durationSec": 1881,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Ajo që ndodh në shtëpinë e “Big Brother VIP”, padyshim që është më e ndjekura e më e komentuara në rrjetet sociale, si edhe në jetën e përditshme. Në lidhje me audiencën shumë të madhe të këtij spektakli ka mendime të ndryshme. Suksesi ka kaluar kufijtë e një spektakli në ekranin e televizorit e tani jemi përballë një fenomeni social që mund të quhet edhe si “Big Brother Mania”."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26833",
-     "title": "“Politika si vallja, duhet të rrish aq sa të ka hije”/Sali Shehu: Rama mendon se është Ylli Polar…",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26833/politika-si-vallja-duhet-te-rrish-aq-sa-te-ka-hije-sali-shehu-rama-mendon-se-eshte-ylli-polar.mp3",
-     "publishedAt": "2026-12-23T09:37:28.000Z",
-     "durationSec": 2048,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Çdo gjë që ndodh rreth e qark nesh, drejtëpërdrejtë nga kryeqyteti. Revista ditore e ndodhive brenda dhe jashtë vendit vjen e trajtuar 360 gradë nga Top Albania Radio me të ftuar në studio, lidhje direkte dhe komunikim direkt me dëgjuesit përmes rrjeteve sociale."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26829",
-     "title": "Skleroza multiple, jo më diagnozë pa shpresë &#8211; Shëndet me Almën",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26829/skleroza-multiple-jo-me-diagnoze-pa-shprese-shendet-me-almen.mp3",
-     "publishedAt": "2026-12-23T09:36:23.000Z",
-     "durationSec": 2094,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Një podcast për shëndetin, ndryshe nga të tjerët! &#8220;Shëndet me Almën&#8221; sjell për ju informacion të saktë, me gjuhë të thjeshtë për shëndetin dhe mirëqenien. Çdo të hënë, gazetarja Alma Demiraj me një karrierë të gjatë në fushën e shëndetësisë, do të diskutojë me mjekë profesionistë shqiptarë dhe të huaj tema që na prekin në jetën e përditshme; që nga zemra te diabeti, nga ushqyerja te shëndeti mendor. Informimi i saktë është hapi i parë për një jetë të shëndetshme."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26831",
-     "title": "Rama njofton bonuset e fundvitit/ Ja kategoritë që përfitojnë!-Edicioni kryesor informativ23/13/2026",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26831/kuvendi-socialistet-miratojne-ndryshimet-per-zevendesimin-e-veliajt-22-12-2026.mp3",
-     "publishedAt": "2026-12-22T18:34:09.000Z",
-     "durationSec": 431,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
     }
    ]
   },
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 368
+   "fails": 369
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 309
+   "fails": 310
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 483
+   "fails": 484
   },
   {
    "id": "ubtcampus",
