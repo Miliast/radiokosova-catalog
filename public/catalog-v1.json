@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T09:28:38.755Z",
+ "generatedAt": "2026-12-30T17:44:10.458Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -2311,6 +2311,15 @@
    "description": "Top Albania Radio promovon muzikën më të zgjedhur shqiptare dhe të huaj, me edicionet informative dhe një larmi programesh kulturore",
    "episodes": [
     {
+     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26934",
+     "title": "Fundi i vitit, Rama e Berisha bëjnë ‘bilancet’!-Edicioni kryesor informativ 30/12/2026",
+     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26934/fundi-i-vitit-rama-e-berisha-bejne-bilancet-edicioni-kryesor-informativ-30-12-2026.mp3",
+     "publishedAt": "2026-12-30T17:40:57.000Z",
+     "durationSec": 320,
+     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
+     "description": "Zhvillimet kryesore të ditës nga vendi, rajoni dhe bota i gjeni të pasqyruara në edicionet informative të lajmeve në Top Albania Radio. Në këtë hapësirë pasqyrohen lajme dhe ngjarje në kohë reale të përpiluara e përcjella pa anshmëri dhe me objektivitet. Informimi real e profesional është misioni i Top Albania Radios."
+    },
+    {
      "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26903",
      "title": "Raporti i BE-së: Shqipëria, nyje e trafikut të drogës në Ballkan! 29/12/2026",
      "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26903/raporti-i-be-se-shqiperia-nyje-e-trafikut-te-droges-ne-ballkan-29-12-2026.mp3",
@@ -2480,15 +2489,6 @@
      "durationSec": 3012,
      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
      "description": "Programi legjendë i muzikës elektronike vjen në Top Albania Radio me Dj që bëri historinë 20 vjeçare, Dori Dj. Bëhuni pjesë e Party-t më shpërthyese ku nuk keni nevojë për biletë, vjen aty ku jeni."
-    },
-    {
-     "id": "1552672198:https://podcasts.topalbaniaradio.com/?post_type=podcast&#038;p=26841",
-     "title": "“T’i vijë TURP, nëse i dashuri im…”, Elijona kritikon ashpër Benardin, debaton me Mateon për Kejsin",
-     "audioUrl": "https://podcasts.topalbaniaradio.com/podcast-download/26841/ti-vije-turp-nese-i-dashuri-im-elijona-kritikon-ashper-benardin-debaton-me-mateon-per-kejsin.mp3",
-     "publishedAt": "2026-12-24T11:22:07.000Z",
-     "durationSec": 1960,
-     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/e9/b8/ace9b80f-53a5-6c7f-91f4-1aa7f0e6766c/mza_17042392388927296044.jpeg/600x600bb.jpg",
-     "description": "Ajo që ndodh në shtëpinë e “Big Brother VIP”, padyshim që është më e ndjekura e më e komentuara në rrjetet sociale, si edhe në jetën e përditshme. Në lidhje me audiencën shumë të madhe të këtij spektakli ka mendime të ndryshme. Suksesi ka kaluar kufijtë e një spektakli në ekranin e televizorit e tani jemi përballë një fenomeni social që mund të quhet edhe si “Big Brother Mania”."
     }
    ]
   },
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 374
+   "fails": 375
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 315
+   "fails": 316
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 489
+   "fails": 490
   },
   {
    "id": "ubtcampus",
