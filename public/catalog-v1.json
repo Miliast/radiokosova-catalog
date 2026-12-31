@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T23:43:27.452Z",
+ "generatedAt": "2026-12-31T06:42:27.502Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -872,6 +872,17 @@
    "description": "Podcast i parë nga një media sportive në Shqipëri. Duele opinionesh nga Antoni, Denisi dhe Ndriçimi; me të ftuar të njohur dhe tifozë të zakonshëm nga komuniteti ynë sportiv.",
    "episodes": [
     {
+     "id": "1849137636:8f73b9e6-c913-45f3-a206-d4e8be176dce",
+     "title": "Versus #309: Episodi i Fundvitit me interistin Marly",
+     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/132669814/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2Fcd8870e7-ddfa-503d-9782-52e4a570fb30.m4a",
+     "publishedAt": "2026-12-31T00:41:41.000Z",
+     "durationSec": 9450,
+     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
+     "description": "Episodi i fundit për këtë vit në Versus, në një ditë të ngjeshur të Premier League dhe me një të ftuar të veçantë. Interisti Marly na sjell jo vetëm komente për futbollin, por edhe humorin tipik të festave të fundvitit, që 2027 të na gjejë duke qeshur. 0:00 Premier League 1:01:47 Serie A 1:33:59 La Liga 2:06:17 Bayern 2:30:33 Parashikime",
+     "episodeNumber": 309,
+     "seasonNumber": 4
+    },
+    {
      "id": "1849137636:cb0825fb-ee44-4e6d-86bc-0a9e61ab0ce1",
      "title": "Versus #308: Christmas Chat, pengmarrje me pyetje-përgjigje dhe diskutim live",
      "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/132163343/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Fd4e85124-c4e9-e313-0160-f8d9c55bfe63.m4a",
@@ -1078,17 +1089,6 @@
      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
      "description": "Komentojmë ndeshjet e fundjavës në ligat kryesore të Europës. Fokusi: derbi Milan - Inter, Juventus - Napoli, performancat e yjeve Lamine Yamal & Kylian Mbappe, klasikja Bayern - Dortmund dhe sfidat emocionuese të Premier League. 0:00 Serie A 1:30:38 Premier League 2:21:04 La Liga 2:45:06 Bundesliga 2:59:32 Parashikimet 3:03:02 Fantasy",
      "episodeNumber": 290,
-     "seasonNumber": 4
-    },
-    {
-     "id": "1849137636:cf4a3565-b4b8-4c0c-be77-cd64e817d96d",
-     "title": "Versus #289: Turpërohet Milani, Interi fiton me autogola!",
-     "audioUrl": "https://anchor.fm/s/f6563050/podcast/play/128386349/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F6c6efa5d-84c0-7a0a-d9d4-809f0d064cd5.m4a",
-     "publishedAt": "2026-10-30T00:08:55.000Z",
-     "durationSec": 10923,
-     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41228436/41228436-1761660604219-02d3fa649b2d5.jpg",
-     "description": "Komentojmë ndeshjet e mesjavës në Itali, Angli dhe Gjermani. Milan për turp, Inter me fat, Bayern \"tenistik\". Analiza dhe parashikime për fundjavën. 0:00 Serie A 1:48:52 Premier League 2:04:08 La Liga 2:11:14 Bundesliga 2:18:19 Parashikime 2:21:57 Superliga Shqiptare",
-     "episodeNumber": 289,
      "seasonNumber": 4
     }
    ]
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 376
+   "fails": 377
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 317
+   "fails": 318
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 491
+   "fails": 492
   },
   {
    "id": "ubtcampus",
