@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T21:55:07.474Z",
+ "generatedAt": "2027-01-01T02:49:18.780Z",
  "podcasts": [
   {
    "id": "1598825570",
@@ -3293,7 +3293,7 @@
   {
    "id": "valarinore",
    "online": true,
-   "fails": 0
+   "fails": 1
   },
   {
    "id": "radiokosovaelire",
@@ -3313,7 +3313,7 @@
   {
    "id": "radionostalgjia",
    "online": false,
-   "fails": 379
+   "fails": 380
   },
   {
    "id": "radiok4",
@@ -3323,7 +3323,7 @@
   {
    "id": "shqiperiaelire",
    "online": false,
-   "fails": 320
+   "fails": 321
   },
   {
    "id": "capitalfm",
@@ -3393,7 +3393,7 @@
   {
    "id": "radio7",
    "online": false,
-   "fails": 494
+   "fails": 495
   },
   {
    "id": "ubtcampus",
